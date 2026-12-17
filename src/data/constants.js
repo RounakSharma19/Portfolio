@@ -1,10 +1,10 @@
 export const Bio = {
   name: "Rounak Sharma",
   roles: [
-    "Full-Stack Software Developer",
+    "Full-Stack Developer",
     "Frontend Engineer",
-    "Backend Developer",
-    "AI Application Developer",
+    "Backend Engineer",
+    "AI Developer",
   ],
   description: `
     Full-Stack Software Developer with 5+ years of experience building scalable web applications using React.js, Next.js, TypeScript, Node.js, and REST APIs. Currently pursuing an M.Sc. in Industrial Informatics at Hochschule Emden/Leer, Germany.
