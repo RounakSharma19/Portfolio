@@ -25,6 +25,11 @@ jobs:
       - name: Install dependencies
         run: npm ci --legacy-peer-deps
 
+      - name: Configure Git identity
+        run: |
+          git config --global user.name "Rounak Sharma"
+          git config --global user.email "85124554+RounakSharma19@users.noreply.github.com"
+
       - name: Build and publish to the existing GitHub Pages branch
         run: npm run deploy
         env:
