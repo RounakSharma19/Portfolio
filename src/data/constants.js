@@ -15,7 +15,7 @@ export const Bio = {
   `,
   github: "https://github.com/RounakSharma19",
   resume:
-    "https://drive.google.com/file/d/1yQX74ImoP-WetuoH1BC5S6wEtDKMEo4z/view?usp=drive_link",
+    "https://drive.google.com/file/d/1QnddMpp_H5YHjAscKJnSD6lgNsC2LcRs/view?usp=drive_link",
   x: "https://twitter.com/Rounak_Sharrma",
   linkedin: "https://www.linkedin.com/in/rounak--sharma/",
   insta: "https://www.instagram.com/_rounak._sharrma/",
