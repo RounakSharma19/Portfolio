@@ -115,6 +115,8 @@ const SkillItem = styled.div`
 const SkillImage = styled.img`
   width: 24px;
   height: 24px;
+  object-fit: contain;
+  flex-shrink: 0;
 `;
 
 const Skills = () => {
@@ -127,7 +129,7 @@ const Skills = () => {
         </Desc>
         <SkillsContainer>
           {skills.map((skill) => (
-            <Skill>
+            <Skill key={skill.title}>
               <SkillTitle>{isUndefinedOrNull(skill.title)}</SkillTitle>
               <SkillList>
                 {skill.skills.map((item) => (
