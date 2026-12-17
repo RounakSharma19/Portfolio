@@ -163,8 +163,8 @@ const ExperienceCard = (props) => {
               <Skills>
                 <b>Skills:</b>
                 <ItemWrapper>
-                  {experience?.skills?.map((skill, index) => (
-                    <Skill>• {skill}</Skill>
+                  {experience?.skills?.map((skill) => (
+                    <Skill key={`${experience.company}-${skill}`}>• {skill}</Skill>
                   ))}
                 </ItemWrapper>
               </Skills>

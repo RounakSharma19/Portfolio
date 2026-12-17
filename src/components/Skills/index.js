@@ -123,8 +123,7 @@ const Skills = () => {
       <Wrapper>
         <Title>Skills</Title>
         <Desc>
-          These are the core skills and technologies I have been actively
-          working with and enhancing over the last 4+ years
+          A practical toolkit across frontend, backend, databases, DevOps, and AI application development.
         </Desc>
         <SkillsContainer>
           {skills.map((skill) => (
@@ -132,8 +131,8 @@ const Skills = () => {
               <SkillTitle>{isUndefinedOrNull(skill.title)}</SkillTitle>
               <SkillList>
                 {skill.skills.map((item) => (
-                  <SkillItem>
-                    <SkillImage src={isUndefinedOrNull(item.image)} />
+                  <SkillItem key={`${skill.title}-${item.name}`}>
+                    {item.image && <SkillImage src={item.image} alt="" loading="lazy" />}
                     {isUndefinedOrNull(item.name)}
                   </SkillItem>
                 ))}

@@ -80,12 +80,12 @@ const index = () => {
             <Wrapper>
                 <Title>Experience</Title>
                 <Desc>
-                  My experience as a Software Engineer spans multiple companies and projects, allowing me to develop versatile skills and deliver impactful solutions
+                  I have contributed to customer platforms, education technology, SaaS dashboards, and digital workflow products across five organisations.
                 </Desc>
                 <TimelineSection>
                     <Timeline>
                         {experiences.map((experience,index) => (
-                            <TimelineItem>
+                            <TimelineItem key={`${experience.company}-${experience.id}`}>
                                 <TimelineSeparator>
                                     <TimelineDot variant="outlined" color="secondary" />
                                     {index !== experiences.length - 1 && <TimelineConnector style={{ background: '#854CE6' }} />}
