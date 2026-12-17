@@ -90,7 +90,6 @@ export const Img = styled.img`
   display: block;
   width: min(30vw, 330px);
   height: min(30vw, 330px);
-  height: auto;
   aspect-ratio: 1 / 1;
   object-fit: cover;
   object-position: center 22%;
