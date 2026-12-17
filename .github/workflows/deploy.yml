@@ -31,7 +31,9 @@ jobs:
           git config --global user.email "85124554+RounakSharma19@users.noreply.github.com"
 
       - name: Build and publish to the existing GitHub Pages branch
-        run: npm run deploy
+        run: |
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          npm run deploy
         env:
           CI: "false"
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
