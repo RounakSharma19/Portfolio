@@ -89,8 +89,9 @@ export const HeroRightContainer = styled.div`
 export const Img = styled.img`
   display: block;
   width: min(30vw, 330px);
+  height: min(30vw, 330px);
   height: auto;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
   object-position: center 22%;
   border-radius: 50%;
@@ -100,9 +101,11 @@ export const Img = styled.img`
 
   @media (max-width: 960px) {
     width: min(72vw, 300px);
+    height: min(72vw, 300px);
   }
   @media (max-width: 640px) {
     width: min(78vw, 270px);
+    height: min(78vw, 270px);
   }
 `;
 
