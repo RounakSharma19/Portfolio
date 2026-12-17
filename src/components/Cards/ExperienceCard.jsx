@@ -76,9 +76,13 @@ const Top = styled.div`
 `;
 
 const Image = styled.img`
+  width: 64px;
   height: 50px;
-  background-color: #000;
-  border-radius: 10px;
+  object-fit: contain;
+  padding: 5px;
+  background-color: #fff;
+  border-radius: 8px;
+  flex-shrink: 0;
   margin-top: 4px;
   @media only screen and (max-width: 768px) {
     height: 40px;
