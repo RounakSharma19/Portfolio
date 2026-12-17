@@ -75,8 +75,11 @@ const Top = styled.div`
 
 const Image = styled.img`
   height: 50px;
-  background-color: #000;
-  border-radius: 10px;
+  max-width: 150px;
+  object-fit: contain;
+  padding: 5px;
+  background-color: #fff;
+  border-radius: 8px;
   margin-top: 4px;
   @media only screen and (max-width: 768px) {
     height: 40px;
@@ -138,10 +141,12 @@ const EducationCard = (props) => {
             <Date>{isUndefinedOrNull(education.date)}</Date>
           </Body>
         </Top>
-        <Grade>
-          <b>Grade: </b>
-          {isUndefinedOrNull(education.grade)}
-        </Grade>
+        {(education.status || education.grade) && (
+          <Grade>
+            <b>{education.status ? "Status: " : "Grade: "}</b>
+            {isUndefinedOrNull(education.status || education.grade)}
+          </Grade>
+        )}
         <Description>
           <Span>{isUndefinedOrNull(education.desc)}</Span>
         </Description>
