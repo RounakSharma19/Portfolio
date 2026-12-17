@@ -88,12 +88,12 @@ export const HeroRightContainer = styled.div`
 
 export const Img = styled.img`
   display: block;
-  width: min(100%, 320px);
+  width: min(30vw, 330px);
   height: auto;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
-  object-position: center top;
-  border-radius: 24px;
+  object-position: center 22%;
+  border-radius: 50%;
   border: 2px solid ${({ theme }) => theme.primary};
   box-shadow: 0 18px 48px rgba(0, 0, 0, 0.28);
   box-sizing: border-box;
@@ -103,7 +103,6 @@ export const Img = styled.img`
   }
   @media (max-width: 640px) {
     width: min(78vw, 270px);
-    border-radius: 20px;
   }
 `;
 
