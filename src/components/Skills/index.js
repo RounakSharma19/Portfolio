@@ -1,5 +1,5 @@
 import React from "react";
-import styled from "styled-components";
+import styled, { useTheme } from "styled-components";
 import { skills } from "../../data/constants";
 import { isUndefinedOrNull } from "../../packages";
 
@@ -117,9 +117,19 @@ const SkillImage = styled.img`
   height: 24px;
   object-fit: contain;
   flex-shrink: 0;
+  display: block;
 `;
 
 const Skills = () => {
+  const theme = useTheme();
+  const themedIcon = (item) => {
+    if (!item.image) return undefined;
+    const isIconifyMonochrome = item.image.includes("api.iconify.design/mdi/") || item.image.includes("api.iconify.design/simple-icons/");
+    if (!isIconifyMonochrome) return item.image;
+    const color = theme.text_primary || "#F2F3F4";
+    return `${item.image}?color=${encodeURIComponent(color)}`;
+  };
+
   return (
     <Container id="skills">
       <Wrapper>
@@ -134,7 +144,7 @@ const Skills = () => {
               <SkillList>
                 {skill.skills.map((item) => (
                   <SkillItem key={`${skill.title}-${item.name}`}>
-                    {item.image && <SkillImage src={item.image} alt="" loading="lazy" />}
+                    {item.image && <SkillImage src={themedIcon(item)} alt={`${item.name} logo`} loading="lazy" onError={(event) => { event.currentTarget.style.display = "none"; }} />}
                     {isUndefinedOrNull(item.name)}
                   </SkillItem>
                 ))}
