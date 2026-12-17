@@ -92,22 +92,31 @@ export const HeroRightContainer = styled.div`
 `;
 
 export const Img = styled.img`
-  position: relative;
-  width: 100%;
-  height: 100%;
-  max-width: 400px;
-  max-height: 400px;
+  display: block;
+  width: min(36vw, 360px);
+  height: min(36vw, 360px);
+  min-width: 280px;
+  min-height: 280px;
+  max-width: 360px;
+  max-height: 360px;
+  object-fit: cover;
+  object-position: center 24%;
+  aspect-ratio: 1 / 1;
   border-radius: 50%;
   border: 2px solid ${({ theme }) => theme.primary};
+  box-sizing: border-box;
+  image-rendering: auto;
 
-  @media (max-width: 768px) {
-    max-width: 400px;
-    max-height: 400px;
+  @media (max-width: 960px) {
+    width: 340px;
+    height: 340px;
   }
 
   @media (max-width: 640px) {
-    max-width: 280px;
-    max-height: 280px;
+    width: 280px;
+    height: 280px;
+    min-width: 280px;
+    min-height: 280px;
   }
 `;
 
