@@ -105,7 +105,7 @@ function Footer() {
             <InstagramIcon />
           </SocialMediaIcon>
         </SocialMediaIcons>
-        <Copyright>&copy; 2024 Rounak Sharrma. All rights reserved.</Copyright>
+        <Copyright>&copy; {new Date().getFullYear()} Rounak Sharrma. All rights reserved.</Copyright>
       </FooterWrapper>
     </FooterContainer>
   );
