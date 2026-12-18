@@ -88,12 +88,13 @@ export const HeroRightContainer = styled.div`
 
 export const Img = styled.img`
   display: block;
-  width: min(30vw, 330px);
-  height: min(30vw, 330px);
+  width: clamp(250px, 30vw, 360px);
+  height: clamp(250px, 30vw, 360px);
   aspect-ratio: 1 / 1;
   object-fit: cover;
-  object-position: center 22%;
+  object-position: center 20%;
   border-radius: 50%;
+  overflow: hidden;
   border: 2px solid ${({ theme }) => theme.primary};
   box-shadow: 0 18px 48px rgba(0, 0, 0, 0.28);
   box-sizing: border-box;
@@ -130,13 +131,13 @@ export const TextLoop = styled.div`
   font-size: clamp(22px, 2.45vw, 32px);
   display: flex;
   align-items: baseline;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   gap: 12px;
   width: 100%;
   color: ${({ theme }) => theme.text_primary};
   line-height: 1.35;
   margin-bottom: 20px;
-  white-space: nowrap;
+  white-space: normal;
 
   @media (max-width: 960px) {
     justify-content: center;
@@ -152,12 +153,14 @@ export const TextLoop = styled.div`
 export const Span = styled.span`
   color: ${({ theme }) => theme.primary};
   cursor: default;
-  white-space: nowrap;
+  white-space: normal;
   min-width: 0;
+  display: inline-flex;
 
+  .Typewriter,
   .Typewriter__wrapper,
   .Typewriter__cursor {
-    white-space: nowrap;
+    white-space: normal;
   }
 `;
 
